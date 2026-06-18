@@ -1,0 +1,60 @@
+body
+{
+	background: linear-gradient(rgba(227,255,208,.35), rgba(151,243,91,.35)), url('food-supply.jpg');
+	background-attachment: fixed;
+	background-size: cover;
+	font-family: Arial, Helvetica, sans-serif;
+}
+.header
+{
+	position: absolute;
+	color: #BAFEC3;
+	text-shadow: -1px 0 #57A585, 0 1px #57A585, 1px 0 #57A585, 0 -1px #57A585;
+	font-size: 40px;
+	top: 5px;
+	left: 25%;
+	width: 50%;
+	height: 25%;
+}
+.form-container{
+	position: absolute;
+	background-color: #BFFFF2;
+	border: 3px solid #57A585;
+	border-radius: 10px;
+	padding: 15px;
+	top: 15%;
+	left: 25%;
+	width: 50%;
+}
+hr{
+	position: relative;
+	border: 2px double #57A585;
+	margin: 5px;
+}
+input[type=submit]{
+	position: relative;
+	background-color: #2A927C;
+	color: white;
+	padding: 12px 20px;
+	border: 2px solid #217765;
+	cursor: pointer;
+	left: 80%;
+}
+input[type=submit]:hover{
+	position: relative;
+	background-color: #C0FFE4;
+	color: black;
+	padding: 12px 20px;
+	border: 2px solid #2A927C;
+	cursor: pointer;
+	left: 80%;
+}
+label{
+	font-size: 25px;
+	margin-left: 10px;
+}
+input[type=text], input[type=date]{
+	height: 30px;
+	border: 1px solid #CCCCCC;
+	border-radius: 4px;
+}
